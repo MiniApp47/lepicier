@@ -335,6 +335,33 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategHash.png",
       farms: [
         {
+          id: "🧽🇺🇸Cali Mousse USA🇺🇸🧽",
+          name: "🧽🇺🇸Cali Mousse USA🇺🇸🧽",
+          badgeText: "🧽🇺🇸Cali Mousse USA🇺🇸🧽",
+          products: [
+            {
+              id: "🥇👹Monster 👹🥇",
+              flag: "🇺🇸",
+              name: "🥇👹Monster 👹🥇",
+              farm: "CaliMonster 🫁",
+              type: "Mousseux",
+              image: "ProductMT.png",
+              video: "VideoMT.mp4",
+              description: "STRAIN DISPONIBLE : ✅Ice Cream Cake 🍦🎂\n ✅Ice Cream Pie🍦🥧\n ✅Papaya🏝️🥭\n ✅Oreoz🥛🍪\n✅Runtz🍇⚡️",
+              tarifs: [
+                { weight: "5G", price: 40.0 },
+                { weight: "10G", price: 60.0 },
+                { weight: "20G", price: 100.0 },
+                { weight: "50G", price: 180.0 },
+                { weight: "100G", price: 310.0 },
+                { weight: "500G", price: 1300.0 },
+                { weight: "1KG", price: 2300.0 },
+                { weight: "2KG", price: 4500.0 },
+              ],
+            },
+          ],
+        },
+        {
           id: "MOUSSEUX",
           name: "🧼 MOUSSEUX",
           badgeText: "Mousseux",
@@ -366,6 +393,25 @@ document.addEventListener("DOMContentLoaded", function () {
           name: "DRYSIFT 🇲🇦",
           badgeText: "Dry",
           products: [
+            {
+              id: "Banana 🍌💥",
+              flag: "🇲🇦",
+              name: "Banana 🍌💥",
+              farm: "NO FARM 🫁",
+              type: "Dry",
+              image: "ProductBN.png",
+              video: "VideoBN.mp4",
+              description: "-Dry sift 90u",
+              tarifs: [
+                { weight: "2G", price: 20.0 },
+                { weight: "5G", price: 40.0 },
+                { weight: "10G", price: 80.0 },
+                { weight: "25G", price: 160.0 },
+                { weight: "50G", price: 250.0 },
+                { weight: "100G", price: 450.0 },
+                { weight: "200G", price: 860.0 },
+              ],
+            },
             {
               id: "Franco’s Fullgas🇫🇷⛽️",
               flag: "🇲🇦",
