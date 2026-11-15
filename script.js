@@ -160,7 +160,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "200G", price: 1400.0 },
               ],
             },
-            {
+           /*  {
               id: "Apple sour 🍎",
               flag: "🇺🇸",
               name: "Apple sour 🍎",
@@ -177,7 +177,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 720.0 },
                 { weight: "200G", price: 1400.0 },
               ],
-            },
+            }, */
             /* {
               id: "Gelato 33 🧬♨️",
               flag: "🇺🇸",
@@ -196,7 +196,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "200G", price: 1400.0 },
               ],
             }, */
-            {
+           /*  {
               id: "rainbow sherbet 💎",
               flag: "🇺🇸",
               name: "Rainbow Sherbet 💎",
@@ -213,8 +213,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 730.0 },
                 { weight: "200G", price: 1400.0 },
               ],
-            },
-            {
+            }, */
+           /*  {
               id: "Frosty Banana 🧊🍌",
               flag: "🇺🇸",
               name: "Frosty Banana 🧊🍌",
@@ -231,7 +231,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 730.0 },
                 { weight: "200G", price: 1400.0 },
               ],
-            },
+            }, */
             {
               id: "Gumbo 🏝️",
               flag: "🇺🇸",
@@ -743,14 +743,14 @@ document.addEventListener("DOMContentLoaded", function () {
               tarifs: [
                 { weight: "0.5G", price: 30.0 },
                 { weight: "1G", price: 60.0 },
-                { weight: "2G", price: 120.0 },
-                { weight: "3G", price: 150.0 },
-                { weight: "5G", price: 200.0 },
-                { weight: "10G", price: 360.0 },
-                { weight: "20G", price: 690.0 },
-                { weight: "50G", price: 1450.0 },
-                { weight: "100G", price: 2600.0 },
-                { weight: "200G", price: 5000.0 },
+                { weight: "2G", price: 100.0 },
+                { weight: "3G", price: 140.0 },
+                { weight: "5G", price: 190.0 },
+                { weight: "10G", price: 350.0 },
+                { weight: "20G", price: 670.0 },
+                { weight: "50G", price: 1350.0 },
+                { weight: "100G", price: 2500.0 },
+                { weight: "200G", price: 4900.0 },
               ],
             },
         /*  {
