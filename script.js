@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
           name: "🇳🇱 Beuh Hollandaise 🇳🇱",
           badgeText: "Beuh Hollandaise",
           products: [
-             {
+            /*  {
               id: "Hollands hoop 💎⚡️",
               flag: "🇳🇱",
               name: "Hoop 💎⚡️",
@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 520.0 },
                 { weight: "200G", price: 1000.0 },
               ],
-            },
+            }, */
             /* {
               id: "Amnesia 🍋",
               flag: "🇳🇱",
@@ -104,7 +104,7 @@ document.addEventListener("DOMContentLoaded", function () {
           name: "🇺🇸 CALI US",
           badgeText: "Cali US",
           products: [
-            {
+          /*   {
               id: "Candy Popper 🍭🍬",
               flag: "🇺🇸",
               name: "Candy Popper 🍭🍬",
@@ -159,7 +159,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 720.0 },
                 { weight: "200G", price: 1400.0 },
               ],
-            },
+            }, */
            /*  {
               id: "Apple sour 🍎",
               flag: "🇺🇸",
@@ -232,7 +232,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "200G", price: 1400.0 },
               ],
             }, */
-            {
+           /*  {
               id: "Gumbo 🏝️",
               flag: "🇺🇸",
               name: "Gumbo 🏝️",
@@ -249,7 +249,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 730.0 },
                 { weight: "200G", price: 1400.0 },
               ],
-            },
+            }, */
             /*  {
               id: "Ice Cherry 🍒🧊",
               flag: "🇺🇸",
@@ -393,7 +393,7 @@ document.addEventListener("DOMContentLoaded", function () {
           name: "DRYSIFT 🇲🇦",
           badgeText: "Dry",
           products: [
-            {
+           /*  {
               id: "Banana 🍌💥",
               flag: "🇲🇦",
               name: "Banana 🍌💥",
@@ -411,7 +411,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 450.0 },
                 { weight: "200G", price: 860.0 },
               ],
-            },
+            }, */
             {
               id: "Franco’s Fullgas🇫🇷⛽️",
               flag: "🇲🇦",
