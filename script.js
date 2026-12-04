@@ -41,13 +41,13 @@ document.addEventListener("DOMContentLoaded", function () {
           badgeText: "Cali Espagne",
           products: [
             {
-              id: "Gelato 420 🍭",
+              id: "Bomba Glue 💣",
               flag: "🇪🇸",
-              name: "Gelato 420 🍭",
+              name: "Bomba Glue 💣",
               farm: "Cali Spain 🇪🇸",
               type: "🇪🇸 CALI",
-              image: "ProductGE.png",
-              video: "VideoGE.mp4",
+              image: "ProductBG.png",
+              video: "VideoBG.mp4",
               description: "Cali Spain 🇪🇸",
               tarifs: [
                 { weight: "2G", price: 30.0 },
