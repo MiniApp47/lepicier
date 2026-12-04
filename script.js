@@ -35,6 +35,47 @@ document.addEventListener("DOMContentLoaded", function () {
       quality: "🍀 WEED",
       image: "CategWeed.png",
       farms: [
+        {
+          id: "CALI_ESPAGNOL",
+          name: "🇪🇸 CALI ESPAGNOL",
+          badgeText: "Cali Espagne",
+          products: [
+            {
+              id: "Gelato 420 🍭",
+              flag: "🇪🇸",
+              name: "Gelato 420 🍭",
+              farm: "Cali Spain 🇪🇸",
+              type: "🇪🇸 CALI",
+              image: "ProductGE.png",
+              video: "VideoGE.mp4",
+              description: "Cali Spain 🇪🇸",
+              tarifs: [
+                { weight: "2G", price: 30.0 },
+                { weight: "5G", price: 60.0 },
+                { weight: "10G", price: 110.0 },
+                { weight: "20G", price: 190.0 },
+                { weight: "50G", price: 360.0 },
+              ],
+            },
+            {
+              id: "Gelato 420 🍭",
+              flag: "🇪🇸",
+              name: "Gelato 420 🍭",
+              farm: "Cali Spain 🇪🇸",
+              type: "🇪🇸 CALI",
+              image: "ProductGE.png",
+              video: "VideoGE.mp4",
+              description: "Cali Spain 🇪🇸",
+              tarifs: [
+                { weight: "2G", price: 30.0 },
+                { weight: "5G", price: 60.0 },
+                { weight: "10G", price: 110.0 },
+                { weight: "20G", price: 190.0 },
+                { weight: "50G", price: 360.0 },
+              ],
+            },
+          ],
+        },
          {
           id: "Beuh Hollandaise 🇳🇱",
           name: "🇳🇱 Beuh Hollandaise 🇳🇱",
@@ -393,6 +434,23 @@ document.addEventListener("DOMContentLoaded", function () {
           name: "DRYSIFT 🇲🇦",
           badgeText: "Dry",
           products: [
+            {
+              id: "Dry sift 🇲🇦",
+              flag: "🇲🇦",
+              name: "Dry sift 🇲🇦",
+              farm: "Drytech X Golden farms🇲🇦",
+              type: "Dry",
+              image: "ProductD.png",
+              video: "VideoD.mp4",
+              description: "-Dry sift 105u \n Strain disponible : \n ✅Limosa Bx🍋‍🟩🍸 \n ✅Super Buff Cherry 🍒 \n ✅Frosted Melon Gelato 🍈 \n ✅Lemon Crasher 🍋💥",
+              tarifs: [
+                { weight: "2G", price: 20.0 },
+                { weight: "5G", price: 50.0 },
+                { weight: "10G", price: 100.0 },
+                { weight: "25G", price: 170.0 },
+                { weight: "50G", price: 280.0 },
+              ],
+            },
            /*  {
               id: "Banana 🍌💥",
               flag: "🇲🇦",
@@ -412,7 +470,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "200G", price: 860.0 },
               ],
             }, */
-            {
+            /* {
               id: "Franco’s Fullgas🇫🇷⛽️",
               flag: "🇲🇦",
               name: "Franco’s Fullgas🇫🇷⛽️",
@@ -430,8 +488,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 460.0 },
                 { weight: "500G", price: 2100.0 },
               ],
-            },
-            {
+            }, */
+           /*  {
               id: "90u 🇲🇦",
               flag: "🇲🇦",
               name: "90u 🇲🇦",
@@ -449,7 +507,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 { weight: "100G", price: 460.0 },
                 { weight: "200G", price: 900.0 },
               ],
-            },
+            }, */
            /*  {
               id: "Oreo 🥛🍩",
               flag: "🇲🇦",
@@ -741,16 +799,13 @@ document.addEventListener("DOMContentLoaded", function () {
               video: "VideoC.mp4",
               description: "0.96%",
               tarifs: [
-                { weight: "0.5G", price: 30.0 },
                 { weight: "1G", price: 60.0 },
-                { weight: "2G", price: 100.0 },
-                { weight: "3G", price: 140.0 },
-                { weight: "5G", price: 190.0 },
-                { weight: "10G", price: 350.0 },
-                { weight: "20G", price: 670.0 },
-                { weight: "50G", price: 1350.0 },
-                { weight: "100G", price: 2500.0 },
-                { weight: "200G", price: 4900.0 },
+                { weight: "2G", price: 110.0 },
+                { weight: "3G", price: 150.0 },
+                { weight: "5G", price: 200.0 },
+                { weight: "10G", price: 360.0 },
+                { weight: "50G", price: 1400.0 },
+                { weight: "100G", price: 2600.0 },
               ],
             },
         /*  {
